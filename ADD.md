@@ -26,7 +26,9 @@ Destination and recipient
 Table view of scheduled alerts and their status
 
 ### Views/View Controllers/Classes
-- 
+- Authorize App View
+- Destination & Recipient View
+- Alerts set/status View
 
 ### Data Models
 - User
