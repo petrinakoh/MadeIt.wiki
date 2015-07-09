@@ -29,4 +29,4 @@ Table view of scheduled alerts and their status
 
 # Data Models
 
-## MVP Milestones
+# MVP Milestones
