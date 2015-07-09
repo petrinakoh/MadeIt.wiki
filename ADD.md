@@ -28,7 +28,13 @@ Table view of scheduled alerts and their status
 ### Views/View Controllers/Classes
 - Authorize App View
 - Destination & Recipient View
+- Contact List View
 - Alerts set/status View
+- User Class
+- Destination Class
+- Location tracking Class
+- Message Class
+- Recipient Class
 
 ### Data Models
 - User
@@ -48,5 +54,5 @@ Table view of scheduled alerts and their status
 -- Access contact list  
 -- Add cancel option  
 - Week 5  
--- Add status of alert/messaging system (table view)
+-- Add status of alert/messaging system (table view)  
 -- Test on users
