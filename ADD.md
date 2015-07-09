@@ -31,14 +31,14 @@ Table view of scheduled alerts and their status
 ### Data Models
 
 ## MVP Milestones
-- Week 1
--- Add location address
+- Week 1  
+-- Add location address  
 -- Add background region mapping
-- Week 2
+- Week 2  
 -- Add background location pinpointing
-- Week 3
--- Authorize app to send texts
+- Week 3  
+-- Authorize app to send texts  
 -- Access contact list
-- Week 4
--- Add cancel option
+- Week 4  
+-- Add cancel option  
 -- Add status of alert/messaging system (table view)
