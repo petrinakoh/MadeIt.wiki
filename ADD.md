@@ -27,6 +27,14 @@ Table view of scheduled alerts and their status
 
 ### Views/View Controllers/Classes
 
+
 ### Data Models
 
 ## MVP Milestones
+- Authorize app to send texts
+- Access contact list
+- Add background region mapping
+- Add background location pinpointing
+- Add location address
+- Add status of alert/messaging system
+- Add cancel option
