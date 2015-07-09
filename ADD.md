@@ -15,18 +15,18 @@ Can use the app to automate that process once they get home
 Similar look: Phone Alarm
 
 ## Technical
-# External Services
+### External Services
 MapKit  
 Region monitoring  
 Text-messaging API
 
-# Screens
+### Screens
 Login/Authorize app  
 Destination and recipient  
 Table view of scheduled alerts and their status
 
-# Views/View Controllers/Classes
+### Views/View Controllers/Classes
 
-# Data Models
+### Data Models
 
-# MVP Milestones
+## MVP Milestones
