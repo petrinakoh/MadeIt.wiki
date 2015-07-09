@@ -26,9 +26,12 @@ Destination and recipient
 Table view of scheduled alerts and their status
 
 ### Views/View Controllers/Classes
-
+- 
 
 ### Data Models
+- User
+- Destination
+- Recipient
 
 ## MVP Milestones
 - Week 1  
@@ -37,8 +40,11 @@ Table view of scheduled alerts and their status
 - Week 2  
 -- Add background location pinpointing
 - Week 3  
+-- Test location identifying
 -- Authorize app to send texts  
--- Access contact list
 - Week 4  
+-- Access contact list  
 -- Add cancel option  
+- Week 5  
 -- Add status of alert/messaging system (table view)
+-- Test on users
