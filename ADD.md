@@ -48,7 +48,7 @@ Table view of scheduled alerts and their status
 - Week 2  
 -- Add background location pinpointing
 - Week 3  
--- Test location identifying
+-- Test location identifying  
 -- Authorize app to send texts  
 - Week 4  
 -- Access contact list  
