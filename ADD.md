@@ -29,7 +29,7 @@ Table view of scheduled alerts and their status
 - Authorize App View
 - Destination & Recipient View
 - Contact List View
-- Alerts set/status View
+- Alerts Table View
 - User Class
 - Destination Class
 - Location tracking Class
