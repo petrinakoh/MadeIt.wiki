@@ -9,9 +9,8 @@ Teenagers who often forget to tell their parents when they have reached a friend
 Young adults who forget to tell their friends when they are home safe after a night out
 
 ## Experience
-Parents asking children to text them when they get home/to school  
-Children often forget  
-Can use the app to automate that process once they get home  
+Example Use:  
+When you leave home to go to your friend's house, your parents may ask you to text them when you get there. However, you often forget and this makes your parents very mad. Using MadeIt, you can schedule an alert for your parents before you even leave your home. Once you reach your friend's house, MadeIt automatically texts your parents to tell them that you made it to your friend's house safely!  
 Similar look: Phone Alarm
 
 ## Technical
@@ -37,22 +36,24 @@ Table view of scheduled alerts and their status
 - Recipient Class
 
 ### Data Models
-- User
+- Alert
 - Destination
 - Recipient
 
 ## MVP Milestones
-- Week 1  
--- Add location address  
+- Week 1 (13 July - 17 July)  
+-- Set up data models  
+-- Set up storyboard views  
 -- Add background region mapping
-- Week 2  
+- Week 2 (20 July - 24 July)  
+-- Continue adding background region mapping  
 -- Add background location pinpointing
-- Week 3  
+- Week 3 (27 July - 31 July)  
 -- Test location identifying  
 -- Authorize app to send texts  
-- Week 4  
+- Week 4 (3 August - 7 August)  
 -- Access contact list  
 -- Add cancel option  
-- Week 5  
+- Week 5 (10 August - 14 August)  
 -- Add status of alert/messaging system (table view)  
 -- Test on users
