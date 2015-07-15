@@ -43,9 +43,13 @@ Table view of scheduled alerts and their status
 ## MVP Milestones
 - Week 1 (13 July - 17 July)  
 -- Set up data models  
+Drafted on paper  
 -- Set up storyboard views  
--- Add background region mapping
+Almost done except for last view which won't show (probably something to do with segue, should fix today)  
+-- Add background region mapping  
+Working on it
 - Week 2 (20 July - 24 July)  
+-- Set up data models in xcode  
 -- Continue adding background region mapping  
 -- Add background location pinpointing
 - Week 3 (27 July - 31 July)  
